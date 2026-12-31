@@ -1,6 +1,6 @@
-# ICBHI Lung Sound Classification
+# Filtering and Classification of ICBHI Lung Sounds
 
-Colab notebooks and the official split file for 4-class lung sound classification on ICBHI 2017, covering wavelet denoising, classical preprocessing (FIR, IIR, NLMS), lightweight classifiers (SVM, XGBoost, Random Forest, MLP), a log-mel CNN, and AudioSet-pretrained MobileNets (`mn04_as`, `mn10_as`).
+Colab notebooks and the official split file for ICBHI 2017 lung sound experiments, centered on wavelet denoising (Universal and adaptive BayesShrink) and classical filtering (FIR, IIR, NLMS) evaluated across lightweight classifiers (SVM, XGBoost, Random Forest, MLP), a log-mel CNN, and AudioSet-pretrained MobileNets (mn04_as, mn10_as).
 
 ## Files
 - `01_synthetic_wavelet_benchmark.ipynb`: Synthetic signal denoising benchmark (Table 1)
